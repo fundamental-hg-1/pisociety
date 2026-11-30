@@ -1,0 +1,119 @@
+/* ==========================================================================
+   PI SOCIETY PIZZA — BRAND THEME & VISUAL FLARE (theme.css)
+   Palette: Artisan Flax (#f5efe6), Warm Flax Hero (#ebe2d3),
+            San Marzano Brick (#b82921) & Toasted Crust Gold (#c48a3f)
+   ========================================================================== */
+:root {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Raw Palette Reference Tokens */
+  --flax-100: #f5efe6;
+  --flax-200: #ebe2d3;
+  --flour-100: #fffdf9;
+  --brick-100: #b82921;
+  --brick-200: #991f18;
+  --crust-gold-100: #c48a3f;
+  --crust-gold-200: #9a6724;
+  --espresso-100: #231915;
+  --espresso-200: #57463f;
+  --espresso-300: #17100d;
+
+  /* Core Architecture Semantic Tokens */
+  --brand-primary: var(--brick-100);
+  --brand-primary-hover: var(--brick-200);
+  --brand-secondary: var(--crust-gold-100);
+  --text-on-brand: #ffffff;
+
+  --bg-page: var(--flax-100);
+  --bg-header: rgba(245, 239, 230, 0.95);
+  --bg-hero: var(--flax-200);
+  --bg-surface: var(--flour-100);
+  --bg-surface-alt: var(--flax-200);
+  --bg-footer: var(--espresso-300);
+
+  --text-main: var(--espresso-100);
+  --text-muted: var(--espresso-200);
+  --text-footer: var(--flax-100);
+
+  --border-subtle: rgba(35, 25, 21, 0.14);
+  --border-strong: rgba(184, 41, 33, 0.38);
+  --shadow-card: 0 10px 26px rgba(35, 25, 21, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Light Warm Flax Hero Backdrop */
+.hero,
+.wrap-hero {
+  background: var(--bg-hero);
+  background-image: none;
+  color: var(--espresso-100);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero h1,
+.wrap-hero h1 {
+  color: var(--espresso-100);
+}
+
+.hero p,
+.wrap-hero p {
+  color: var(--espresso-200);
+}
+
+.hero h1 .accent,
+.wrap-hero h1 .accent {
+  color: var(--brick-100);
+}
+
+.site-header {
+  border-bottom: 2px solid rgba(184, 41, 33, 0.35);
+}
+
+.hero-badges .badge:not(.badge-accent) {
+  background: var(--flour-100);
+  border-color: rgba(184, 41, 33, 0.32);
+  color: var(--espresso-100);
+}
+
+.brand-strip .accent,
+.brand-strip strong {
+  color: var(--brick-100);
+}
+
+.eyebrow,
+.section-eyebrow,
+.blog-eyebrow {
+  color: var(--brick-100);
+  border-color: rgba(184, 41, 33, 0.25);
+}
+
+.hero-showcase {
+  border-color: rgba(184, 41, 33, 0.28);
+  box-shadow: 0 16px 36px rgba(35, 25, 21, 0.14);
+}
+
+.menu-card,
+.menu-category-group.panel,
+.visit-card,
+.card,
+.dispatch-card {
+  border-top: 3px solid var(--brand-primary);
+}
+
+.story-monogram {
+  background: linear-gradient(135deg, var(--brick-100) 0%, var(--crust-gold-100) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+  box-shadow: 0 8px 20px rgba(184, 41, 33, 0.25);
+}
+
+/* Distinct .badge-accent (Espresso & Crust-Gold pill vs. Brick-Red .btn-primary) */
+.badge-accent,
+.hero-badges .badge.badge-accent {
+  background: #231915;
+  border: 1px solid #c48a3f;
+  color: #eab354;
+}

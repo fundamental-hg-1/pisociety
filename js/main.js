@@ -123,7 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="menu-category-header">
                     <div class="menu-category-title-row">
                         <h3>${escapeHtml(section.category)}</h3>
-                        ${section.price ? `<span class="menu-category-price">${escapeHtml(section.price)}</span>` : ""}
+                        ${section.price ? `<span class="menu-category-price menu-price">${escapeHtml(section.price)}</span>` : ""}
                     </div>
                     ${section.description ? `<p class="menu-category-desc">${escapeHtml(section.description)}</p>` : ""}
                 </div>
@@ -135,9 +135,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 groupHtml += `
                     <div class="menu-item">
                         ${item.number ? `<div class="menu-number">${escapeHtml(item.number)}</div>` : ""}
-                        <div class="item-heading">
+                        <div class="item-heading menu-card-header">
                             <h4>${escapeHtml(item.name)}</h4>
-                            ${item.price ? `<strong class="${item.price.includes("|") ? "price-dual" : ""}">${escapeHtml(item.price)}</strong>` : ""}
+                            ${item.price ? `<strong class="menu-price ${item.price.includes("|") ? "price-dual" : ""}">${escapeHtml(item.price)}</strong>` : ""}
                         </div>
                         ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
                     </div>
